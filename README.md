@@ -1,56 +1,24 @@
-# Hi there, I'm Moch Rasya Irgiawan 👋
+# 👋 Halo, Saya Moch Rasya Irgiawan! 🎉
 
-🎓 Informatics Engineering Student at Universitas Islam Negeri Maulana Malik Ibrahim Malang<br>
-💻 Passionate about Mobile Programming & Software Development<br>
-🌱 Currently learning Flutter & Dart<br>
-📍 Malang, Indonesia
+## 📋 Informasi Pribadi
+- **Nama:** Moch Rasya Irgiawan
+- **NIM:** 240605110221
+- **Kelas Praktikum:** [Isi Kelas Kamu, misal: B]
 
----
-
-## 🚀 About Me
-
-- 🔭 Currently working on **Mobile Programming Practical Projects**
-- 📚 Focused on building clean and functional mobile applications
-- 🤝 Open to collaboration on Flutter & Mobile App projects
-- ⚡ Enjoy solving problems with code
-
----
-
-## 🛠️ Tech Stack
-
-### Mobile Development
-![Flutter](https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white)
-![Dart](https://img.shields.io/badge/Dart-0175C2?style=for-the-badge&logo=dart&logoColor=white)
-
-### Tools & Platforms
-![Android Studio](https://img.shields.io/badge/Android_Studio-3DDC84?style=for-the-badge&logo=android-studio&logoColor=white)
-![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visual-studio-code&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
-
----
-
-## 📱 Featured Projects
-
-### 🔥 Praktikum Mobile Programming
-A collection of mobile programming assignments and projects built using Flutter (V A R A — Smart Urban Explorer).
-
-👉 Repository: [uts-mobile-vara](https://github.com/Rasyairgiawan/uts-mobile-vara)
-
----
-
-## 📊 GitHub Stats
-
-![Rasya's GitHub stats](https://github-readme-stats.vercel.app/api?username=Rasyairgiawan&show_icons=true&theme=default)
-![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=Rasyairgiawan&layout=compact&theme=default)
-
----
-
-## 📫 Connect With Me
-
-[![Gmail](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:rasyairgi20@gmail.com)
-[![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://instagram.com/USERNAME_IG_KAMU)
-
----
-
-✨ *"Keep learning, keep building, and never stop improving."*
+| No | Tgl | Praktikum ke | Topik | Laporan | Repository |
+| :-: | :-: | :-: | :--- | :-: | :-: |
+| 1 | 03-09-2025 | 01 | Pengenalan Mobile Programming dan Setup Lingkungan | [Modul 01](LINK_LAPORAN_01) | [Program](LINK_REPO_01) |
+| 2 | 03-09-2025 | 01 | Widget Row dan Column | [Modul 02](LINK_LAPORAN_02) | [Program](LINK_REPO_02) |
+| 3 | 10-09-2025 | 02 | Pengaturan Layout Row dan Column di Flutter | [Modul 03](LINK_LAPORAN_03) | [Program](LINK_REPO_03) |
+| 4 | 10-09-2025 | 02 | Widget Flexible dan Expanded | [Modul 04](LINK_LAPORAN_04) | [Program](LINK_REPO_04) |
+| 5 | 17-09-2025 | 03 | Widget Flexible dan Expanded | [Modul 05](LINK_LAPORAN_05) | [Program](LINK_REPO_05) |
+| 6 | 17-09-2025 | 03 | Widget Flexible dan Expanded | [Modul 06](LINK_LAPORAN_06) | [Program](LINK_REPO_06) |
+| 7 | 24-09-2025 | 04 | Navigasi Antar Halaman Menggunakan MaterialPageRoute dan Named Route | [Modul 07](LINK_LAPORAN_07) | [Program](LINK_REPO_07) |
+| 8 | 24-09-2025 | 04 | Navigasi Antar Halaman dengan Mengirimkan Argumen Menggunakan Named Route | [Modul 08](LINK_LAPORAN_08) | [Program](LINK_REPO_08) |
+| 9 | 01-10-2025 | 05 | StatefulWidget | [Modul 09](LINK_LAPORAN_09) | [Program](LINK_REPO_09) |
+| 10 | 08-10-2025 | 06 | Desain GUI, Navigasi, dan Integrasi API dengan JSON Serialization di Flutter | [Modul 10](LINK_LAPORAN_10) | [Program](LINK_REPO_10) |
+| 11 | 15-10-2025 | 07 | Manajemen State dengan GetX | [Modul 11](LINK_LAPORAN_11) | [Program](LINK_REPO_11) |
+| 12 | 25-10-2025 | 08 | Ujian Tengah Semester | [Laporan UTS](LINK_LAPORAN_UTS) | [Program](https://github.com/Rasyairgiawan/uts-mobile-vara) |
+| 13 | 05-11-2025 | 09 | Akses Lokasi dengan GPS di Flutter | [Modul 12](LINK_LAPORAN_12) | [Program](LINK_REPO_12) |
+| 14 | 19-11-2025 | 10 | Operasi CRUD (Create, Read, Update, Delete) di Flutter dengan REST API | [Modul 13](LINK_LAPORAN_13) | [Program](LINK_REPO_13) |
+| 15 | 11-12-2025 | 11 | Ujian Akhir Semester | [Laporan UAS](LINK_LAPORAN_UAS) | [Program](https://github.com/Rasyairgiawan/uts-mobile-vara) |
