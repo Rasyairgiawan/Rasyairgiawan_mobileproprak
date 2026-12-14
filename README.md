@@ -21,4 +21,4 @@
 | 12 | 25-10-2025 | 08 | Ujian Tengah Semester | Laporan UTS | [Program](https://github.com/Rasyairgiawan/uts-mobile-vara) |
 | 13 | 05-11-2025 | 09 | Akses Lokasi dengan GPS di Flutter | [Modul 12](https://github.com/Rasyairgiawan/Rasyairgiawan_mobileproprak/blob/main/laporan/Laporan_Modul_12.pdf) | [Program](https://github.com/Rasyairgiawan/praktikum12) |
 | 14 | 19-11-2025 | 10 | Operasi CRUD (Create, Read, Update, Delete) di Flutter dengan REST API | [Modul 13](https://github.com/Rasyairgiawan/Rasyairgiawan_mobileproprak/blob/main/laporan/Laporan_Modul_13.pdf) | [Program](https://github.com/Rasyairgiawan/praktikum13) |
-| 15 | 11-12-2025 | 11 | Ujian Akhir Semester | Laporan UAS | [Program](https://github.com/Rasyairgiawan/uts-mobile-vara) |
+| 15 | 11-12-2025 | 11 | Ujian Akhir Semester | [Laporan UAS](https://github.com/Rasyairgiawan/Rasyairgiawan_mobileproprak/blob/main/laporan/Laporan_UAS_VARA.pdf) | [Program](https://github.com/Rasyairgiawan/uts-mobile-vara) |
