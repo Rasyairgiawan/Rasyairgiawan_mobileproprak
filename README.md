@@ -1,30 +1,56 @@
-# Hi, I'm Moch Rasya Irgiawan 👋
+# Hi there, I'm Moch Rasya Irgiawan 👋
 
-Selamat datang di profil GitHub saya!
-
-### Tentang Saya
-- **Nama:** Moch Rasya Irgiawan
-- **NIM:** 240605110128
-- **Universitas:** Universitas Islam Negeri Maulana Malik Ibrahim Malang
-- **Program Studi:** Teknik Informatika
-- **Fokus:** Mobile Development (Flutter & Dart)
+🎓 Informatics Engineering Student at Universitas Islam Negeri Maulana Malik Ibrahim Malang<br>
+💻 Passionate about Mobile Programming & Software Development<br>
+🌱 Currently learning Flutter & Dart<br>
+📍 Malang, Indonesia
 
 ---
 
-### Project Praktikum Mobile Programming
+## 🚀 About Me
 
-#### 📱 [V A R A — Smart Urban Explorer](https://github.com/Rasyairgiawan/uts-mobile-vara)
-Aplikasi mobile berbasis **Flutter** untuk eksplorasi ruang ikonik dan destinasi perkotaan di 5 kota besar Indonesia (Jakarta, Malang, Bandung, Yogyakarta, Surabaya) dengan desain monokrom minimalis.
-
-**Fitur Utama:**
-- **Alur Autentikasi & Onboarding:** Splash Screen, Onboarding 3 slide, Register & Login tervalidasi (`shared_preferences`), serta pemilihan Kota Favorit.
-- **100 Destinasi & Cuaca Real-Time:** Integrasi lokasi GPS/Manual dan cuaca real-time (Open-Meteo API) dengan rekomendasi aktivitas pintar.
-- **Ulasan Pengunjung Ala Google Maps:** Skor rating, grafik distribusi bintang 5–1, sentimen pengunjung, dan kartu ulasan.
-- **Rencana Kunjungan & Notifikasi:** Simpan destinasi favorit (bookmark), pengingat kunjungan, serta animasi *Skeleton Loading*.
+- 🔭 Currently working on **Mobile Programming Practical Projects**
+- 📚 Focused on building clean and functional mobile applications
+- 🤝 Open to collaboration on Flutter & Mobile App projects
+- ⚡ Enjoy solving problems with code
 
 ---
 
-### Tech Stack
+## 🛠️ Tech Stack
+
+### Mobile Development
 ![Flutter](https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white)
 ![Dart](https://img.shields.io/badge/Dart-0175C2?style=for-the-badge&logo=dart&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white)
+
+### Tools & Platforms
+![Android Studio](https://img.shields.io/badge/Android_Studio-3DDC84?style=for-the-badge&logo=android-studio&logoColor=white)
+![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visual-studio-code&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+
+---
+
+## 📱 Featured Projects
+
+### 🔥 Praktikum Mobile Programming
+A collection of mobile programming assignments and projects built using Flutter (V A R A — Smart Urban Explorer).
+
+👉 Repository: [uts-mobile-vara](https://github.com/Rasyairgiawan/uts-mobile-vara)
+
+---
+
+## 📊 GitHub Stats
+
+![Rasya's GitHub stats](https://github-readme-stats.vercel.app/api?username=Rasyairgiawan&show_icons=true&theme=default)
+![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=Rasyairgiawan&layout=compact&theme=default)
+
+---
+
+## 📫 Connect With Me
+
+[![Gmail](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:rasyairgi20@gmail.com)
+[![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://instagram.com/USERNAME_IG_KAMU)
+
+---
+
+✨ *"Keep learning, keep building, and never stop improving."*
