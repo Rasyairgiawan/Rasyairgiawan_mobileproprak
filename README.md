@@ -3,7 +3,7 @@
 ## 📋 Informasi Pribadi
 - **Nama:** Moch Rasya Irgiawan
 - **NIM:** 240605110221
-- **Kelas Praktikum:** [Isi Kelas Kamu, misal: B]
+- **Kelas Praktikum:** F
 
 | No | Tgl | Praktikum ke | Topik | Laporan | Repository |
 | :-: | :-: | :-: | :--- | :-: | :-: |
